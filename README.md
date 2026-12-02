@@ -55,6 +55,7 @@ Cada producto se almacena en un nodo y contiene:
 - Visualizar los tres tipos de recorrido
 - Estadísticas del árbol (número de productos, altura, etc.)
 - Datos de ejemplo precargados (productos tecnológicos)
+- Easter egg de Tung Tung Sahur al introducir el código Konami (↑ ↑ ↓ ↓ ← → ← → B A)
 
 ## Autor
 

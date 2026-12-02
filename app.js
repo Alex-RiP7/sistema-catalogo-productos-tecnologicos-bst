@@ -252,6 +252,29 @@ const postordenDiv = document.getElementById('postorden');
 const statsDiv = document.getElementById('stats');
 const resultadoBusqueda = document.getElementById('resultadoBusqueda');
 
+const codigoKonami = [
+    'ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown',
+    'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight',
+    'b', 'a'
+];
+let posicionKonami = 0;
+
+document.addEventListener('keydown', e => {
+    if (e.target instanceof HTMLElement &&
+        (e.target.isContentEditable || e.target.matches('input, select, textarea'))) {
+        return;
+    }
+
+    const tecla = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    posicionKonami = tecla === codigoKonami[posicionKonami]
+        ? posicionKonami + 1
+        : tecla === codigoKonami[0] ? 1 : 0;
+
+    if (posicionKonami === codigoKonami.length) {
+        window.location.href = 'easter-egg.html';
+    }
+});
+
 function mostrarMensaje(texto, tipo = 'exito') {
     mensaje.textContent = texto;
     mensaje.className = `mensaje ${tipo}`;
